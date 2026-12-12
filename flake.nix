@@ -12,8 +12,12 @@
 
   inputs = {
     nixarchy.url = "github:olafkfreund/nixarchy/release";
-
     nixpkgs.follows = "nixarchy/nixpkgs";
+
+    silentSDDM = {
+      url = "github:uiriansan/SilentSDDM";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
 
     tagstudio = {
       url = "github:TagStudioDev/TagStudio";
